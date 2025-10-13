@@ -2,6 +2,8 @@
 
 This is a deployable Vite + React project for the **Open House AR Map** application.
 
+Currently deployed to https://np-open-house-map.vercel.app/
+
 ## Quick start
 
 1. Install dependencies:
