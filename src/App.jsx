@@ -222,8 +222,10 @@ export default function OpenHouseAR() {
 
   return (
     <div className="min-h-screen w-full bg-zinc-950 text-white p-4 flex flex-col items-center">
-      <img className="w-64" src="/ICT-Logo.png" alt="ICT Logo" />
-      <h1 className="text-2xl font-bold mb-2 text-center">NP Open House Quest</h1>
+      <div className="grid grid-cols-2 items-center">
+        <img className="w-64" src="/ICT-Logo.png" alt="ICT Logo" />
+        <h1 className="text-2xl font-bold mb-2 text-center">NP Open House Quest</h1>
+      </div>
 
       {/* Camera feed */}
       
