@@ -15,7 +15,7 @@ const STATIONS = [
   },
   {
     id: "DS",
-    name: "DS",
+    name: "AAA",
     code: "OPENHOUSE:DS",
     position: { x: "20%", y: "40%" },
     question: "Which of the following best describes what Data Science students learn?",
@@ -42,7 +42,7 @@ const STATIONS = [
   },
   {
     id: "GENERIC",
-    name: "GENERIC",
+    name: "ICT",
     code: "OPENHOUSE:GENERIC",
     position: { x: "30%", y: "85%" },
     question: "Which of the following best describes learning in NP ICT?",
