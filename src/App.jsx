@@ -160,6 +160,8 @@ export default function OpenHouseAR() {
 
   // 🎯 QR Detection Handler
   function onDetected(payload) {
+    if (questionModal) return; // ✅ Prevent double scan while question is open
+
     const match = validatePayload(payload);
     if (!match) return;
     const id = match.id;
