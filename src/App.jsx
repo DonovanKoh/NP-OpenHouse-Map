@@ -18,7 +18,7 @@ const STATIONS = [
     name: "AAA",
     code: "OPENHOUSE:DS",
     position: { x: "20%", y: "40%" },
-    question: "Which of the following best describes what Data Science students learn?",
+    question: "Which of the following best describes what Applied AI & Analytics student learn?",
     choices: ["Repairing computer hardware", "Designing websites only", "Writing legal contracts", "Analysing data to discover patterns and insights"],
     correctIndex: 3,
   },
